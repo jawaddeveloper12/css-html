@@ -1,0 +1,95 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#maindiv{
+    display: flex;
+    width: 100%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+div h1{
+    color: blue
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    padding: 10Px;
+
+}
+nav ul li{
+    margin: 20px;
+}
+#jawad{
+    width: auto;
+}
+#secondmaindiv{
+    
+    width: 100%;
+}
+#jawaddiv{
+    
+    width: 49%;
+    height: 500px;
+    display: inline-block;
+}
+#picdiv{
+   
+    width: 49%;
+    height: 500px;
+    display: inline-block;
+    vertical-align: middle;
+    
+    
+}
+#jawadsecond{
+    padding: 50px;
+}
+nav ul button{
+    background-color: blue;
+    color: whitesmoke;
+    font-size: larger;
+    border-radius: 20px;
+    border: 1px wheat;
+    cursor: pointer;
+}
+#maindivcards{
+    width: 100%;
+    margin: 40px;
+    align-items: center;
+    
+}
+#mycards{
+    text-align: center;
+    color: black;
+
+    
+}
+#imgcards{
+    
+    width: 31%;
+    display: inline-block;
+    margin: 8px;
+    height: 100px;
+    
+}
+#imgcardstwo{
+    
+    width: 31%;
+    display: inline-block;
+    margin: 8px;
+    
+
+
+}#imgcardsthree{
+    
+    width: 31%;
+    display: inline-block;
+    margin: 8px;
+    padding-right: 30px;
+
+
+}
